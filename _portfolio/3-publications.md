@@ -34,7 +34,7 @@ title: Publications
 | Agga Arteaga, S., & Wojtylak, K.I. (Forthcoming, 2027). *Iyaɨma jito* (Le Petit Prince). Warsaw: University of Warsaw Press.                                                                               |
 | Moreno, J., Wojtylak, K.I., & Menschel, J. (2024). *Cartilla de enseñanza de la lengua nonuya*. Manuscript. Leticia. [University of Warsaw Repository](https://repozytorium.uw.edu.pl/handle/item/176528). |
 
-<p class="item-intro text-muted publication-heading">Articles and Book Chapters</p>
+<p class="item-intro text-muted">Articles and Book Chapters</p>
 
 |                                                                                                                                                                                                                                                                                                                                                                                                         |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
